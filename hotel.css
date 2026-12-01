@@ -1,0 +1,11 @@
+body{box-sizing: border-box;}
+header img{position:relative;
+width: 100%;}
+nav{color:white;
+display:inline-block;}
+nav span{color: white;
+padding: 20px;}
+#box{position:absolute;}
+header{display:flex;
+justify-content: space-around;}
+#Home{position:absolute;}
