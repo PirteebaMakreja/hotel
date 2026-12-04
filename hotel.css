@@ -1,12 +1,26 @@
 body{box-sizing: border-box;
-color: antiquewhite;}
-header img{position:relative;
-width: 100%;}
-nav{color:white;
-display:inline-block;}
-nav span{color: white;
-padding: 20px;}
-#box{position:absolute;}
+margin:0;
+padding: 0;}
+nav a{padding: 20px;
+text-decoration: none;
+color: white;}
+nav a:hover{color:burlywood;
+text-decoration: underline;}
+
+
 header{display:flex;
-justify-content: space-around;}
-#Home{position:absolute;}
+    color: white;
+align-items: center;
+justify-content:space-around;
+}
+#Home{
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)),url(picture\ of\ hotel.jpg);
+background-size:cover;
+height:800px;
+background-repeat: no-repeat;
+text-align: center;
+
+}
+
+
+ 
