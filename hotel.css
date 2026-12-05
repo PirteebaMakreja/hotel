@@ -5,22 +5,50 @@ nav a{padding: 20px;
 text-decoration: none;
 color: white;}
 nav a:hover{color:burlywood;
-text-decoration: underline;}
-
-
+text-decoration: underline;
+transition: 1s;}
 header{display:flex;
     color: white;
 align-items: center;
-justify-content:space-around;
-}
-#Home{
-    background: linear-gradient(to right, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)),url(picture\ of\ hotel.jpg);
+justify-content:space-around;}
+header button{padding: 10px;
+border: 2px solid  rgb(158, 131, 96);
+background-color: rgba(245, 245, 245,0.1);
+color:white;}
+header button:hover{background-color: rgb(158, 131, 96);
+color: rgb(253, 210, 153);}
+#Home{background: linear-gradient(to right, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.4)),url(picture\ of\ hotel.jpg);
 background-size:cover;
 height:800px;
 background-repeat: no-repeat;
-text-align: center;
+text-align: center;}
+#box{color: white;
+    position:absolute;
+  top:150px;
+    left:480px;
 
 }
-
-
+#box h3{color: burlywood;
+}
+#box h1{font-size: 84px;
+color:white;
+margin: 0px;}
+#box #h1{color: burlywood;
+font-size: 84px;
+margin: 0px;
+font-style: italic;}
+#box button{padding:15px;
+margin: 20px;}
+#rooms{background-color: burlywood;
+border: none;
+color:rgb(73, 73, 73);}
+#rooms:hover{transform: translateY(-10px);
+transition: 1s;}
+#stay{background-color: rgba(255, 255, 255,0.1);
+border: 1px solid white;
+color: white;}
+#stay:hover{background-color: white;
+color: black;
+transform: translateY(-10px);
+transition: 1s;}
  
